@@ -33,7 +33,7 @@ from datetime import datetime, timedelta, timezone
 # CONSTANTES
 # ==============================================================================
 REGISTROS_POR_DIA = 24
-TAXA_MARKETPLACE = 0.125          # ⚠️ ARQUITETURA_1_1.md cita 10% — confirmar o valor real do jogo
+TAXA_MARKETPLACE = 0.075
 LUCRO_REAL_DESEJADO = 0.07
 DIAS_SWING = 12
 SHIFT_ALVO = DIAS_SWING * REGISTROS_POR_DIA   # só usado p/ posicionar o holdout; o alvo é por tempo
